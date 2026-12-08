@@ -1,6 +1,6 @@
 """Histogram functions for single-cell mIF data.
 
-Includes functions to calculate histogram values with optional log
+Includes functions to calculate histogram values with optional log2
 transformation and to plot the resulting histograms.
 """
 import numpy as np
